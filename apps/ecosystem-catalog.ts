@@ -277,6 +277,11 @@ export const sandboxes: EcosystemItem[] = [
 		background: '#ffffff',
 	},
 	{
+		name: 'SandboxPlease',
+		href: '/docs/ecosystem/sandboxes/sandboxplease/',
+		background: '#2563eb',
+	},
+	{
 		name: 'Vercel Sandbox',
 		href: '/docs/ecosystem/sandboxes/vercel/',
 		icon: 'https://svgl.app/library/vercel.svg',
